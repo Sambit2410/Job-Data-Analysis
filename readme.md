@@ -17,11 +17,11 @@ Dataset: lukebarousse/data_jobs
 
 🌍 Q1. Country with the Highest Average Salary
 Result: 
-Belarus has the highest average salary.
+Highest Average Salary: Belarus - 400000.0
 
 🏢 Q2. Company Posting the Most Jobs
 Result: 
-Emprego posted the most jobs in 2023.
+Emprego Posted the most jobs i.e. 6664
 
 💰 Q3. Mean Salary vs Median Salary
 Observation: 
@@ -36,8 +36,8 @@ Compared the salary distribution of:
 Observation
 
 📈 Data Scientists have the highest salary distribution.
-💼 Data Engineers have the second-highest salary distribution.
-📉 Data Analysts have the lowest salary distribution.
+💼 Data Analysts have the second-highest salary distribution.
+📉 Data Engineer have the lowest salary distribution.
 📊 Data Scientist salaries have the widest spread.
 ⭐ Data Scientist and Data Engineer roles contain more high-salary outliers.
 📷 Visualizations
@@ -47,16 +47,8 @@ Observation
 Job_Data_Analysis/
 │
 ├── 📓 Job_data_analysis.ipynb
-└── 📄 README.md
-🚀 How to Run
-1️⃣ Clone the Repository
-git clone https://github.com/uday7219/uday.SIP.Ai.Ml.git
-2️⃣ Install Required Libraries
-pip install pandas numpy matplotlib datasets
-3️⃣ Open Jupyter Notebook
-jupyter notebook
-4️⃣ Run the Notebook
-Open Job_data_analysis.ipynb and run all the cells.
+└── 📄 readme.md
+
 
 🎯 Key Learnings
 📥 Loading datasets from Hugging Face
