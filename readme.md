@@ -14,6 +14,7 @@ Dataset: lukebarousse/data_jobs
 📈 Matplotlib
 🤗 Hugging Face Datasets
 📌 Analysis Performed
+
 🌍 Q1. Country with the Highest Average Salary
 Result: Belarus has the highest average salary.
 
@@ -74,6 +75,6 @@ This project provided valuable insights into salary trends across different job 
 Overall, this project strengthened my skills in Python, data manipulation, statistical analysis, and data visualization while giving me practical experience working with real-world datasets.
 
 👨‍💻 Author
-Uday Sharma
+Sambit Kumar Barik
 
-🔗 GitHub: https://github.com/uday7219
+🔗 GitHub: https://github.com/Sambit2410
