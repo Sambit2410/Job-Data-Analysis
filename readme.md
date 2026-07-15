@@ -1,4 +1,5 @@
 📊 Job Data Analysis
+
 📖 About the Project
 This project analyzes job market data using Python to understand salary trends across different countries, companies, and job roles. The dataset is taken from the lukebarousse/data_jobs dataset available on Hugging Face.
 
