@@ -16,13 +16,16 @@ Dataset: lukebarousse/data_jobs
 📌 Analysis Performed
 
 🌍 Q1. Country with the Highest Average Salary
-Result: Belarus has the highest average salary.
+Result: 
+Belarus has the highest average salary.
 
 🏢 Q2. Company Posting the Most Jobs
-Result: Emprego posted the most jobs in 2023.
+Result: 
+Emprego posted the most jobs in 2023.
 
 💰 Q3. Mean Salary vs Median Salary
-Observation: Most job roles have a higher mean salary than median salary, indicating that high-salary outliers increase the average salary.
+Observation: 
+Most job roles have a higher mean salary than median salary, indicating that high-salary outliers increase the average salary.
 
 📊 Q4. Salary Distribution Analysis
 Compared the salary distribution of:
